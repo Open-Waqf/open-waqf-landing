@@ -1,9 +1,168 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://open-waqf.org/</loc>
-        <lastmod>2026-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/ar/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/fr/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/es/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/it/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/id/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/ur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/tr/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/bn/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/fa/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
+    </url>
+    <url>
+        <loc>https://open-waqf.org/ms/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://open-waqf.org/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://open-waqf.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://open-waqf.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://open-waqf.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://open-waqf.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://open-waqf.org/id/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://open-waqf.org/ur/"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://open-waqf.org/tr/"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://open-waqf.org/bn/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://open-waqf.org/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ms" href="https://open-waqf.org/ms/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://open-waqf.org/"/>
     </url>
 </urlset>
