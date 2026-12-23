@@ -69,21 +69,22 @@
 </head>
 <body class="antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen relative">
 
-<!-- One real page per language. The box opens the page of the chosen language. -->
+<!-- One real page per language. The box opens the page of the chosen language and keeps the
+     choice on this device, so the main address opens it next time. Nothing is sent anywhere. -->
 <div class="absolute top-4 end-4 z-50">
-    <select aria-label="زبان" onchange="location.href=this.value"
+    <select aria-label="زبان" onchange="try{localStorage.setItem('ow-lang',this.selectedOptions[0].lang)}catch(e){}location.href=this.value"
             class="bg-slate-800/80 border border-white/15 text-slate-50 rounded-xl min-h-[44px] px-3 text-[15px]">
-        <option value="/">English</option>
-        <option value="/ar/">العربية</option>
-        <option value="/fr/">Français</option>
-        <option value="/es/">Español</option>
-        <option value="/it/">Italiano</option>
-        <option value="/id/">Bahasa Indonesia</option>
-        <option value="/ur/" selected>اردو</option>
-        <option value="/tr/">Türkçe</option>
-        <option value="/bn/">বাংলা</option>
-        <option value="/fa/">فارسی</option>
-        <option value="/ms/">Bahasa Melayu</option>
+        <option value="/" lang="en">English</option>
+        <option value="/ar/" lang="ar">العربية</option>
+        <option value="/fr/" lang="fr">Français</option>
+        <option value="/es/" lang="es">Español</option>
+        <option value="/it/" lang="it">Italiano</option>
+        <option value="/id/" lang="id">Bahasa Indonesia</option>
+        <option value="/ur/" lang="ur" selected>اردو</option>
+        <option value="/tr/" lang="tr">Türkçe</option>
+        <option value="/bn/" lang="bn">বাংলা</option>
+        <option value="/fa/" lang="fa">فارسی</option>
+        <option value="/ms/" lang="ms">Bahasa Melayu</option>
     </select>
 </div>
 

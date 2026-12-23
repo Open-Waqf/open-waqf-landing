@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+{{openInLanguage}}
     <title>{{title}}</title>
     <link rel="canonical" href="{{url}}">
     {{hreflang}}
@@ -57,9 +57,10 @@
 </head>
 <body class="antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen relative">
 
-<!-- One real page per language. The box opens the page of the chosen language. -->
+<!-- One real page per language. The box opens the page of the chosen language and keeps the
+     choice on this device, so the main address opens it next time. Nothing is sent anywhere. -->
 <div class="absolute top-4 end-4 z-50">
-    <select aria-label="{{language}}" onchange="location.href=this.value"
+    <select aria-label="{{language}}" onchange="try{localStorage.setItem('ow-lang',this.selectedOptions[0].lang)}catch(e){}location.href=this.value"
             class="bg-slate-800/80 border border-white/15 text-slate-50 rounded-xl min-h-[44px] px-3 text-[15px]">
         {{options}}
     </select>

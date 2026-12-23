@@ -34,5 +34,18 @@ Do not edit `index.html`, the language folders, `sitemap.xml` or `styles.css` by
   `http://localhost:8000/`.
 
 Each page names itself as the canonical address and links to the other languages, so a search
-engine can show the right one. The site loads no outside script and sets no cookie; the app icons
-come from each app's own website.
+engine can show the right one.
+
+## The visitor's language
+
+The main address `open-waqf.org/` opens in the visitor's own language. A few lines of script inside
+the English page (`OPEN_IN_LANGUAGE` in `build.mjs`) decide, in this order:
+
+1. the language the visitor chose in the language box, if any;
+2. the first language in the browser's list that the site has (so German, then Turkish, opens Turkish);
+3. English.
+
+A link to a language page (`/fr/`, `/ar/`) always opens that page. The choice made in the box is
+kept on the visitor's device (local storage, key `ow-lang`) and is never sent anywhere.
+
+The site loads no outside script and sets no cookie; the app icons come from each app's own website.

@@ -5,7 +5,8 @@
 //
 // One real page per language (index.html for English, <code>/index.html for the others), the
 // sitemap, and styles.css. The pages are plain HTML: no script draws them, so a search engine
-// reads everything. The output is committed, because the host serves the repository as it is.
+// reads everything. The only script is a few lines in the English page that open the visitor's
+// own language (see OPEN_IN_LANGUAGE). The output is committed, because the host serves the repository as it is.
 // Texts: src/texts.mjs. Page skeleton: src/page.html. Styles: Tailwind 3, run once here with npx
 // (it scans the pages for the classes they use), so the site loads no outside script.
 import {execFileSync} from 'node:child_process';
@@ -92,11 +93,36 @@ function card(app, lang) {
         `;
 }
 
+// Only on the main address: open the visitor's own language. A language chosen in the box wins;
+// else the first language of the browser's list that we have; else the page stays in English.
+// A link to a language page never moves. "in" is the old code some browsers still give for "id".
+const OPEN_IN_LANGUAGE = `    <script>
+        (function () {
+            try {
+                var have = ${JSON.stringify(LANGS)};
+                var want = localStorage.getItem('ow-lang');
+                if (have.indexOf(want) < 0) {
+                    want = null;
+                    var list = navigator.languages || [navigator.language];
+                    for (var i = 0; i < list.length && !want; i++) {
+                        var code = String(list[i]).toLowerCase().split('-')[0];
+                        if (code === 'in') code = 'id';
+                        if (have.indexOf(code) >= 0) want = code;
+                    }
+                }
+                if (want && want !== 'en') location.replace('/' + want + '/' + location.hash);
+            } catch (e) {
+            }
+        })();
+    </script>
+`;
+
 function render(lang) {
     const t = TEXTS[lang];
     const url = ORIGIN + path(lang);
     const values = {
         lang, dir: RTL.includes(lang) ? 'rtl' : 'ltr', url,
+        openInLanguage: lang === 'en' ? OPEN_IN_LANGUAGE : '',
         title: esc(t.title), description: esc(t.description),
         hreflang: [...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${ORIGIN}${path(l)}">`),
             `<link rel="alternate" hreflang="x-default" href="${ORIGIN}/">`].join('\n    '),
@@ -105,7 +131,7 @@ function render(lang) {
             logo: `${ORIGIN}/img/social-preview.png`, description: t.description, sameAs: ['https://github.com/Open-Waqf'],
         }).replace(/</g, '\\u003c'),
         language: esc(t.language),
-        options: LANGS.map((l) => `<option value="${path(l)}"${l === lang ? ' selected' : ''}>${LANG_NAMES[l]}</option>`).join('\n        '),
+        options: LANGS.map((l) => `<option value="${path(l)}" lang="${l}"${l === lang ? ' selected' : ''}>${LANG_NAMES[l]}</option>`).join('\n        '),
         lead: t.lead.map(bright).join('<br>\n        '),
         contribute: esc(t.contribute),
         cards: APPS.map((app) => card(app, lang)).join('\n'),
